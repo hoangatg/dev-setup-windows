@@ -1,0 +1,57 @@
+[user]
+	name = Your Name
+	email = your@email.com
+
+[init]
+	defaultBranch = main
+
+[core]
+	autocrlf = true
+	editor = code --wait
+	pager = delta
+
+[pull]
+	rebase = true
+
+[push]
+	autoSetupRemote = true
+
+[fetch]
+	prune = true
+
+[diff]
+	algorithm = histogram
+	colorMoved = default
+
+[merge]
+	conflictstyle = zdiff3
+
+[rerere]
+	enabled = true
+
+[column]
+	ui = auto
+
+[branch]
+	sort = -committerdate
+
+[interactive]
+	diffFilter = delta --color-only
+
+[delta]
+	navigate = true
+	dark = true
+	line-numbers = true
+	side-by-side = true
+
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+	lg = log --oneline --graph --decorate --all -20
+	last = log -1 HEAD --stat
+	undo = reset HEAD~1 --mixed
+	amend = commit --amend --no-edit
+	wip = commit -am 'WIP'
+	aliases = config --get-regexp alias

@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    "GitHub.vscode-pull-request-github",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "usernamehw.errorlens",
+    "yoavbls.pretty-ts-errors",
+    "ms-vscode-remote.remote-wsl",
+    "ms-vscode-remote.remote-containers",
+    "ms-azuretools.vscode-docker",
+    "bradlc.vscode-tailwindcss",
+    "christian-kohler.path-intellisense",
+    "wix.vscode-import-cost",
+    "rangav.vscode-thunder-client",
+    "Gruntfuggly.todo-tree",
+    "streetsidesoftware.code-spell-checker",
+    "catppuccin.catppuccin-vsc",
+    "catppuccin.catppuccin-vsc-icons"
+  ]
+}
